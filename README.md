@@ -39,6 +39,7 @@ The main objective of this project is to guide students in making informed caree
 **Korakoppula Anirudh**
 
 B.Tech (Artificial Intelligence & Machine Learning)
-Malla Reddy Engineering College and Management Sciences, Hyderabad
 
 GitHub Repository: Career-Navigator-BY-Anirudh-korakoppula
+
+NOTE : We Are Implementing the new features in it We are working on it We will uplode the new features Project file in Few months.....
